@@ -28,9 +28,13 @@ ENV/
 env.bak/
 venv.bak/
 
-# Environment variables
+# Environment variables and sensitive config
 .env
 config.py
+
+# Exclude any files with real credentials
+config_real.py
+.env.local
 
 # Database files
 *.db
